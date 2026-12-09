@@ -1,0 +1,20 @@
+.leaflet-container{background:#f2f3ed;color:#173b41;font:14px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.places,.layers-box{position:absolute;z-index:850;background:#fff;color:#203e42;border:1px solid #b5c3c0;border-radius:8px;box-shadow:0 2px 9px #19393625;font:14px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.places{top:12px;left:12px;display:flex;padding:3px;gap:2px}.places button{border:0;border-radius:5px;background:transparent;color:inherit;padding:9px 13px;font:inherit;font-weight:650;cursor:pointer}
+.places button[aria-pressed=true]{background:#214950;color:white}.places button:hover:not([aria-pressed=true]){background:#edf1ed}
+.layers-box{right:12px;top:12px;max-width:276px}.layers-box summary{padding:10px 14px;cursor:pointer;font-weight:700}
+.layers-body{padding:0 12px 10px;overflow:auto;max-height:min(65vh,570px);overscroll-behavior:contain}
+.layers-body h2{margin:6px 0 7px;font-size:15px}.layers-body label{display:flex;align-items:center;gap:7px;min-height:26px;cursor:pointer}.layers-body input{margin:0;accent-color:#245a5f}
+.key{display:inline-block;width:14px;height:10px;flex:none;box-sizing:border-box;border:1px solid #0003;border-radius:2px;background:var(--ink)}.key.point{border-radius:100%;width:10px;height:10px;margin:0 2px}.key.line{height:3px;border:0}.key.outline{border:2px solid var(--ink);background:none}
+.subkey{margin:1px 0 5px 22px;color:#425354;font-size:12px}.subkey div{display:flex;align-items:center;gap:6px;margin:.2em 0}
+.layers-body p{margin:6px 0;max-width:200px}.site-pin>span{display:block;width:12px;height:12px;border:2px solid white;border-radius:50%;background:var(--site);box-shadow:0 0 0 1px var(--site)}
+.site-pin b{position:absolute;bottom:15px;left:7px;padding:4px 8px;white-space:nowrap;border:1px solid #fff9;border-radius:5px;background:var(--site);color:white;font:700 14px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;box-shadow:0 1px 5px #12283055}
+.place-note{pointer-events:none!important}.place-note span{position:absolute;white-space:nowrap;color:#204356;background:#fffffff2;border:1px solid #aebdb9;border-radius:3px;padding:1px 5px;font:600 11px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.place-note.west span{right:6px;bottom:4px}.place-note.east span{left:6px;top:4px}
+.city-view .place-note{display:none}.leaflet-tooltip th,.leaflet-popup th{text-align:left;padding-right:6px}.leaflet-control-attribution{max-width:70vw}
+.places :focus-visible,.layers-box :focus-visible{outline:2px solid #087c91;outline-offset:1px}
+@media(max-width:720px){.places{top:7px;left:7px}.places button{padding:8px 10px}.layers-box{top:54px;right:7px;max-width:calc(100vw - 22px)}.layers-body{max-height:52vh}.layers-box summary{padding:8px 11px}.leaflet-control-attribution{font-size:9px}}
+@media(max-width:720px){
+  .city-view .pin-amur b{left:auto;right:6px}
+  .place-note.west span{left:6px;right:auto}
+}
+.place-note.inward span{right:6px;top:4px}
